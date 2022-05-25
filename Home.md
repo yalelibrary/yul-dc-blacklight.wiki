@@ -1,3 +1,3 @@
 Welcome to the yul-dc-blacklight wiki!
 
-* [Code coverage](code-coverage)
+* [Documentation](https://github.com/yalelibrary/yul-dc-documentation/wiki)
